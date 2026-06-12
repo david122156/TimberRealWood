@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sc Timber Real Wood SRL — Cele mai bune prețuri la lemne</title>
+    <meta
+      name="description"
+      content="Sc Timber Real Wood SRL vinde lemn de foc și cherestea, cu transport inclus în județul Dâmbovița. Oferim cele mai bune prețuri."
+    />
+    <style>
+      :root{
+        --bg:#0b1220;
+        --card:#0f1b33;
+        --text:#e8eefc;
+        --muted:#b9c7e6;
+        --accent:#4ea1ff;
+        --accent2:#35d07f;
+        --border:rgba(255,255,255,.10);
+        --shadow: 0 10px 30px rgba(0,0,0,.35);
+      }
+      *{box-sizing:border-box}
+      html,body{height:100%}
+      body{
+        margin:0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+        color:var(--text);
+        background:
+          radial-gradient(1200px 600px at 10% 0%, rgba(78,161,255,.18), transparent 55%),
+          radial-gradient(900px 500px at 90% 10%, rgba(53,208,127,.14), transparent 55%),
+          linear-gradient(180deg, #070c16 0%, var(--bg) 55%, #070c16 100%);
+      }
+      a{color:inherit}
+      .container{max-width:1100px;margin:0 auto;padding:24px}
+      header{
+        position:sticky; top:0; z-index:10;
+        backdrop-filter:saturate(150%) blur(10px);
+        background:rgba(7,12,22,.65);
+        border-bottom:1px solid var(--border);
+      }
+      .nav{
+        display:flex; align-items:center; justify-content:space-between; gap:16px;
+        padding:14px 24px;
+        max-width:1100px; margin:0 auto;
+      }
+      .brand{display:flex;flex-direction:column;line-height:1.15}
+      .brand strong{font-size:15px;letter-spacing:.2px}
+      .brand span{font-size:12px;color:var(--muted)}
+      .nav a.btn{
+        text-decoration:none;
+        display:inline-flex;align-items:center;justify-content:center;
+        padding:10px 14px;border-radius:12px;
+        background:linear-gradient(135deg,var(--accent),#6fd3ff);
+        color:#06101f;font-weight:700;
+        box-shadow:0 8px 22px rgba(78,161,255,.28);
+      }
+      .hero{padding:44px 0 10px}
+      .hero-grid{
+        display:grid; gap:20px;
+        grid-template-columns: 1.2fr .8fr;
+        align-items:stretch;
+      }
+      @media (max-width: 900px){
+        .hero-grid{grid-template-columns: 1fr}
+        header{position:static}
+      }
+      .card{
+        background:rgba(15,27,51,.72);
+        border:1px solid var(--border);
+        border-radius:18px;
+        box-shadow:var(--shadow);
+      }
+      .hero-card{padding:26px 26px 22px}
+      .kicker{
+        display:inline-flex;gap:10px;align-items:center;
+        padding:8px 12px;border-radius:999px;
+        background:rgba(78,161,255,.12);
+        border:1px solid rgba(78,161,255,.25);
+        color:#cfe6ff;font-weight:650;font-size:12px;
+      }
+      h1{margin:14px 0 10px;font-size:40px;line-height:1.05;letter-spacing:-.6px}
+      @media (max-width: 520px){ h1{font-size:32px} }
+      p{margin:0;color:var(--muted);line-height:1.6}
+      .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+      .btn{
+        text-decoration:none;
+        display:inline-flex;align-items:center;justify-content:center;gap:10px;
+        padding:12px 14px;border-radius:12px;
+        font-weight:750;
+        border:1px solid var(--border);
+        background:rgba(255,255,255,.06);
+      }
+      .btn.primary{
+        background:linear-gradient(135deg,var(--accent2),#7ff5b7);
+        color:#06101f;
+        border-color:rgba(53,208,127,.35);
+        box-shadow:0 10px 26px rgba(53,208,127,.20);
+      }
+      .btn.secondary{
+        background:rgba(78,161,255,.10);
+        border-color:rgba(78,161,255,.25);
+      }
+      .aside{padding:18px}
+      .aside h3{margin:0 0 10px;font-size:14px;letter-spacing:.2px}
+      .badges{display:flex;flex-direction:column;gap:10px}
+      .badge{
+        display:flex;gap:10px;align-items:flex-start;
+        padding:12px;border-radius:14px;
+        background:rgba(255,255,255,.05);
+        border:1px solid var(--border);
+      }
+      .dot{
+        width:10px;height:10px;border-radius:50%;
+        margin-top:4px; flex:0 0 auto;
+        background:var(--accent2);
+        box-shadow:0 0 0 4px rgba(53,208,127,.12);
+      }
+      .badge strong{display:block;font-size:13px}
+      .badge span{display:block;color:var(--muted);font-size:12px;line-height:1.4;margin-top:2px}
+      section{padding:22px 0}
+      .section-title{
+        display:flex; align-items:end; justify-content:space-between; gap:12px;
+        margin-bottom:12px;
+      }
+      .section-title h2{margin:0;font-size:18px;letter-spacing:.2px}
+      .section-title small{color:var(--muted)}
+      .table-wrap{overflow:auto;border-radius:18px;border:1px solid var(--border);box-shadow:var(--shadow)}
+      table{width:100%;border-collapse:collapse;min-width:620px;background:rgba(15,27,51,.55)}
+      th,td{padding:14px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+      th{font-size:12px;letter-spacing:.25px;text-transform:uppercase;color:#d9e6ff;background:rgba(255,255,255,.04)}
+      td{color:var(--muted)}
+      td strong{color:var(--text)}
+      tr:last-child td{border-bottom:none}
+      .note{
+        margin-top:12px;
+        padding:14px 16px;
+        border:1px dashed rgba(255,255,255,.18);
+        border-radius:16px;
+        background:rgba(255,255,255,.04);
+        color:var(--muted);
+      }
+      .contact{
+        display:grid; gap:14px;
+        grid-template-columns: 1fr 1fr;
+      }
+      @media (max-width: 900px){ .contact{grid-template-columns:1fr} }
+      .contact .card{padding:18px}
+      .contact h3{margin:0 0 8px}
+      footer{
+        padding:30px 0 40px;
+        color:rgba(185,199,230,.85);
+        border-top:1px solid var(--border);
+        margin-top:18px;
+      }
+      footer .fine{font-size:12px;line-height:1.6}
+      .mono{font-variant-numeric: tabular-nums}
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <div class="brand">
+          <strong>Sc Timber Real Wood SRL</strong>
+          <span>Lemn de foc &amp; cherestea • transport inclus</span>
+        </div>
+        <a class="btn" href="tel:+407663373122">Sună: <span class="mono">0766 337 3122</span></a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" id="acasa">
+        <div class="hero-grid">
+          <div class="card hero-card">
+            <div class="kicker">Cele mai bune prețuri • Livrare rapidă</div>
+            <h1>Lemne de calitate, la preț corect, cu transport inclus.</h1>
+            <p>
+              Sc Timber Real Wood SRL vinde <strong>lemn de foc</strong> (esență tare, fag, carpen) și
+              <strong>cherestea de stejar</strong>, cu transport inclus în județul <strong>Dâmbovița</strong>.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#preturi">Vezi prețurile</a>
+              <a class="btn secondary" href="#contact">Comandă telefonic</a>
+            </div>
+          </div>
+
+          <aside class="card aside" aria-label="Avantaje">
+            <h3>De ce noi</h3>
+            <div class="badges">
+              <div class="badge">
+                <div class="dot" aria-hidden="true"></div>
+                <div>
+                  <strong>Prețuri competitive</strong>
+                  <span>Transparență totală: prețurile sunt afișate clar, cu transport inclus.</span>
+                </div>
+              </div>
+              <div class="badge">
+                <div class="dot" aria-hidden="true"></div>
+                <div>
+                  <strong>Transport în Dâmbovița</strong>
+                  <span>Livrăm în județul Dâmbovița, iar pentru comenzi mari și în județele limitrofe.</span>
+                </div>
+              </div>
+              <div class="badge">
+                <div class="dot" aria-hidden="true"></div>
+                <div>
+                  <strong>Comenzi mari</strong>
+                  <span>Pentru comenzi de peste <strong>30 m³</strong>, transport și în județele limitrofe.</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="preturi">
+        <div class="section-title">
+          <h2>Produse &amp; prețuri</h2>
+          <small>Toate prețurile includ transport</small>
+        </div>
+        <div class="table-wrap" role="region" aria-label="Tabel prețuri" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th>Produs</th>
+                <th>Preț</th>
+                <th>Detalii</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Lemn de foc — esență tare</strong></td>
+                <td><strong>500 lei / m³</strong></td>
+                <td>Cu transport inclus.</td>
+              </tr>
+              <tr>
+                <td><strong>Cherestea de stejar</strong></td>
+                <td><strong>2000–5000 lei / m³</strong></td>
+                <td>Cu transport inclus, în funcție de calitate.</td>
+              </tr>
+              <tr>
+                <td><strong>Lemn de foc — fag</strong></td>
+                <td><strong>600 lei / m³</strong></td>
+                <td>Cu transport inclus.</td>
+              </tr>
+              <tr>
+                <td><strong>Lemn de foc — carpen</strong></td>
+                <td><strong>430 lei / m³</strong></td>
+                <td>Cu transport inclus.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">
+          <strong>Transport:</strong> în județul Dâmbovița (România). Pentru comenzi de peste
+          <strong>30 m³</strong>, transport și în județele limitrofe.
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-title">
+          <h2>Contact &amp; comenzi</h2>
+          <small>Răspundem rapid</small>
+        </div>
+        <div class="contact">
+          <div class="card">
+            <h3>Sc Timber Real Wood SRL</h3>
+            <p>
+              Comenzi telefonice:
+              <strong class="mono">0766 337 3122</strong>
+            </p>
+            <div class="hero-actions" style="margin-top:14px">
+              <a class="btn primary" href="tel:+407663373122">Sună acum</a>
+              <a class="btn" href="#preturi">Înapoi la prețuri</a>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Zona de livrare</h3>
+            <p>
+              Transport în județul <strong>Dâmbovița</strong>, iar pentru comenzi de peste
+              <strong>30 m³</strong> livrăm și în județele limitrofe.
+            </p>
+            <p style="margin-top:10px">
+              Pentru ofertă și disponibilitate, sunați la
+              <a href="tel:+407663373122" class="mono"><strong>0766 337 3122</strong></a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="fine">
+          © <span id="y"></span> Sc Timber Real Wood SRL. Toate drepturile rezervate.
+          <br />
+          * Prețurile pot varia în funcție de stoc, distanță și condițiile de livrare. Sunați pentru confirmare.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
